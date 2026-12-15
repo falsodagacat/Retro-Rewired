@@ -15,6 +15,10 @@
 #include <stdlib.h>
 #include <string.h>
 
+#ifdef __ANDROID__
+extern char *Platform_Android_GetStoredPath(void);
+#endif
+
 #define NATIVE_ASSETS_PATH_MAX                   1024
 #define NATIVE_ASSETS_DIR_NAME                   "assets"
 #define NATIVE_ASSETS_BIGFILE_PATH               "BIGFILE.BIG"
