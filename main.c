@@ -1,5 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS
+#if !defined(__ANDROID__)
 #define SDL_MAIN_HANDLED
+#endif
 
 #include <stdio.h>
 #include <stdlib.h>
