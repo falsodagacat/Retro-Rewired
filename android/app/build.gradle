@@ -1,6 +1,7 @@
 plugins { id "com.android.application" }
 
 android {
+    sourceSets { main.java.srcDirs += ["src/main/java"] }
     namespace "com.ctrnative"
     compileSdk 35
 
