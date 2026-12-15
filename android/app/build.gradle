@@ -3,6 +3,7 @@ apply plugin: 'com.android.application'
 android {
     namespace 'com.ctrnative'
     compileSdk 34
+    ndkVersion '27.2.12479018'
 
     defaultConfig {
         applicationId "com.ctrnative"
