@@ -86,7 +86,7 @@ add_subdirectory(externals/SDL)
 
 # CTR Native
 if(ANDROID)
-    add_library(ctr_native SHARED main.c)
+    add_library(ctr_native SHARED main.c platform/native_android.c)
 else()
     add_executable(ctr_native main.c)
 endif()
