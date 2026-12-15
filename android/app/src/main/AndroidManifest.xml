@@ -9,10 +9,16 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
         android:label="CTR Native"
         android:requestLegacyExternalStorage="true"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+
+        <activity
+            android:name=".CTRNativeLauncherActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout"
+            android:label="CTR Native Setup"
+            android:screenOrientation="landscape"
+            android:exported="false" />
 
         <activity
             android:name=".CTRNativeActivity"
